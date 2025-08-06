@@ -1,0 +1,46 @@
+ body {
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+    }
+
+    .container {
+      width: 1440px;
+      height: 696px;
+      margin: 0 auto;
+      padding: 0 156px;
+      box-sizing: border-box;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .gallery {
+        width: 1128px;
+        height: 648px;
+      display: grid;
+      grid-template-columns: repeat(3, 320px);
+      grid-template-rows: repeat(3, 200px);
+      gap: 24px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .gallery-item {
+      width: 320px;
+      height: 200px;
+    }
+
+    .gallery-image {
+      width: 320px;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-image:hover {
+      transform: scale(1.05);
+      cursor: pointer;
+    }
